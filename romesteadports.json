@@ -1,0 +1,9 @@
+[
+  {
+    "Protocol": "Both",
+    "Port": 8050,
+    "Ref": "ApplicationPort1",
+    "Name": "Game Port",
+    "Description": "Main Romestead server port"
+  }
+]

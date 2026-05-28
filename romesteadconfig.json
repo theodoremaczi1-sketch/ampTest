@@ -1,0 +1,107 @@
+[
+  {
+    "DisplayName": "World Name",
+    "Category": "Romestead",
+    "Subcategory": "World",
+    "Description": "World name to automatically load. On first launch, enable Auto Create and Load World to create this world.",
+    "Keywords": "world,name,auto,start",
+    "FieldName": "AutoStartWorldName",
+    "InputType": "text",
+    "ParamFieldName": "$.AutoStartWorldName",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "AMPWorld"
+  },
+  {
+    "DisplayName": "Auto Create and Load World",
+    "Category": "Romestead",
+    "Subcategory": "World",
+    "Description": "Create the named world if it does not exist, then load it. Leave enabled for first launch; it can stay enabled if Romestead handles existing worlds safely.",
+    "Keywords": "auto,create,load,world",
+    "FieldName": "AutoCreateAndLoadWorld",
+    "InputType": "checkbox",
+    "ParamFieldName": "$.AutoCreateAndLoadWorld",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "true",
+    "EnumValues": {
+      "False": "false",
+      "True": "true"
+    }
+  },
+  {
+    "DisplayName": "World Size",
+    "Category": "Romestead",
+    "Subcategory": "World",
+    "Description": "World size value used when creating a new world. 1 is the known working/default value.",
+    "Keywords": "world,size",
+    "FieldName": "AutoCreateWorldSize",
+    "InputType": "number",
+    "ParamFieldName": "$.AutoCreateWorldSize",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "1"
+  },
+  {
+    "DisplayName": "World Seed",
+    "Category": "Romestead",
+    "Subcategory": "World",
+    "Description": "Optional world seed. Leave empty to allow Romestead to choose one.",
+    "Keywords": "world,seed",
+    "FieldName": "AutoCreateWorldSeed",
+    "InputType": "text",
+    "ParamFieldName": "$.AutoCreateWorldSeed",
+    "IncludeInCommandLine": false,
+    "DefaultValue": ""
+  },
+  {
+    "DisplayName": "Server Password",
+    "Category": "Romestead",
+    "Subcategory": "Server",
+    "Description": "Server password. Default is blank, which disables password protection.",
+    "Keywords": "password",
+    "FieldName": "Password",
+    "InputType": "password",
+    "ParamFieldName": "$.Password",
+    "IncludeInCommandLine": false,
+    "DefaultValue": ""
+  },
+  {
+    "DisplayName": "Server Port",
+    "Category": "Romestead",
+    "Subcategory": "Network",
+    "Description": "Main Romestead server port. Forward this port as TCP/UDP.",
+    "Keywords": "port,network",
+    "FieldName": "ApplicationPort1",
+    "InputType": "number",
+    "ParamFieldName": "$.Port",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "8050",
+    "Suffix": "TCP/UDP"
+  },
+  {
+    "DisplayName": "Maximum Players",
+    "Category": "Romestead",
+    "Subcategory": "Server",
+    "Description": "Maximum number of players.",
+    "Keywords": "max,players",
+    "FieldName": "MaxPlayers",
+    "InputType": "number",
+    "ParamFieldName": "$.MaxPlayers",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "8"
+  },
+  {
+    "DisplayName": "Enable Cheats",
+    "Category": "Romestead",
+    "Subcategory": "Server",
+    "Description": "Enable cheats on the server.",
+    "Keywords": "cheats",
+    "FieldName": "EnableCheats",
+    "InputType": "checkbox",
+    "ParamFieldName": "$.EnableCheats",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "false",
+    "EnumValues": {
+      "False": "false",
+      "True": "true"
+    }
+  }
+]
